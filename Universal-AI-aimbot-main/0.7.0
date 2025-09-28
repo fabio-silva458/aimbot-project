@@ -1,0 +1,12 @@
+Collecting loguru
+  Downloading loguru-0.7.3-py3-none-any.whl.metadata (22 kB)
+Collecting colorama>=0.3.4 (from loguru)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting win32-setctime>=1.0.0 (from loguru)
+  Downloading win32_setctime-1.2.0-py3-none-any.whl.metadata (2.4 kB)
+Downloading loguru-0.7.3-py3-none-any.whl (61 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading win32_setctime-1.2.0-py3-none-any.whl (4.1 kB)
+Installing collected packages: win32-setctime, colorama, loguru
+
+Successfully installed colorama-0.4.6 loguru-0.7.3 win32-setctime-1.2.0

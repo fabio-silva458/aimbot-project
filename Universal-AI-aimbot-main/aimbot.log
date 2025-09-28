@@ -1,0 +1,24 @@
+2025-09-28 10:42:07.451 | INFO     | __main__:_setup_screen_capture:87 - Screen capture region: {'top': 315, 'left': 735, 'width': 450, 'height': 450}
+2025-09-28 10:42:07.452 | WARNING  | __main__:_load_model:102 - Updated model name to modern version: yolov8s
+2025-09-28 10:42:07.505 | INFO     | __main__:_load_model:109 - Loaded model: yolov8s
+2025-09-28 10:42:07.506 | INFO     | __main__:_load_model:110 - Confidence threshold: 0.5
+2025-09-28 10:42:07.666 | INFO     | __main__:_setup_input_handlers:125 - Input handlers setup complete
+2025-09-28 10:42:07.666 | INFO     | __main__:__init__:63 - Modern Aimbot initialized successfully
+2025-09-28 10:42:07.666 | INFO     | __main__:run:321 - Starting modern aimbot...
+2025-09-28 10:42:24.026 | ERROR    | __main__:run:367 - Runtime error: Failed in nopython mode pipeline (step: nopython frontend)
+[1m[1m[1mnon-precise type pyobject[0m
+[0m[1mDuring: typing of argument at C:\aimbot-project\Universal-AI-aimbot-main\modern_script.py (147)[0m
+[1m
+File "modern_script.py", line 147:[0m
+[1m    def _on_quit_key(self, key):
+        <source elided>
+    
+[1m    @jit(nopython=True)
+[0m    [1m^[0m[0m
+
+[0m[1mDuring: Pass nopython_type_inference[0m 
+
+This error may have been caused by the following argument(s):
+- argument 0: [1mCannot determine Numba type of <class '__main__.ModernAimbot'>[0m
+
+2025-09-28 10:42:24.031 | INFO     | __main__:_cleanup:385 - Cleanup completed

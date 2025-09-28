@@ -1,0 +1,30 @@
+{
+    "aimbot": {
+        "head_offset": -15,
+        "smoothness": 2,
+        "target_lock_threshold": 20,
+        "capture_size": 450
+    },
+    "model": {
+        "confidence_threshold": 0.5,
+        "model_name": "yolov5s",
+        "pretrained": true,
+        "allowed_classes": [
+            0
+        ]
+    },
+    "display": {
+        "window_name": "Aimbot",
+        "window_topmost": true,
+        "show_fps": true,
+        "show_target_info": true
+    },
+    "controls": {
+        "activation_button": "right",
+        "quit_key": "q"
+    },
+    "performance": {
+        "device_idx": 0,
+        "use_cuda": true
+    }
+}

@@ -1,0 +1,34 @@
+# Modernized Dependencies for Universal AI Aimbot
+# Updated for better performance and usability
+
+# Core ML and Computer Vision
+ultralytics>=8.0.0  # YOLOv8/YOLOv11 - Modern object detection
+torch>=2.0.0        # PyTorch with latest optimizations
+torchvision>=0.15.0 # Computer vision utilities
+opencv-python>=4.8.0 # Latest OpenCV with optimizations
+numpy>=1.24.0       # Latest NumPy with SIMD optimizations
+
+# Performance Optimization
+numba>=0.57.0       # JIT compilation for speed
+cupy-cuda12x>=12.0.0 # GPU acceleration (if CUDA available)
+
+# Screen Capture (Modern Alternative)
+mss>=9.0.0          # Fast, cross-platform screen capture
+Pillow>=10.0.0     # Image processing
+
+# Input Control (Modern Alternatives)
+mouse>=0.7.1       # Fast mouse control
+keyboard>=1.13.13  # Fast keyboard control
+
+# Async and Threading
+asyncio-mqtt>=0.13.0 # Async capabilities
+threading-timer>=0.1.0 # Better threading
+
+# Configuration and Utilities
+pydantic>=2.0.0    # Modern configuration validation
+rich>=13.0.0       # Beautiful console output
+loguru>=0.7.0      # Modern logging
+
+# Optional: Advanced Features
+onnxruntime>=1.15.0 # ONNX runtime for model optimization
+tensorrt>=8.6.0    # NVIDIA TensorRT (if available)
